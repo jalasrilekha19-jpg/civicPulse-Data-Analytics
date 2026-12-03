@@ -1,0 +1,15 @@
+import pandas as pd
+
+raw_file = "VUVL_dockets_2025_11.csv"
+rejects_file = "rejects.csv"
+
+raw = pd.read_csv(raw_file)
+rejects = pd.read_csv(rejects_file)
+
+print("Raw rows:", len(raw))
+print("Rejected rows:", len(rejects))
+
+print("\nReject details:")
+print(rejects[["DOCKET_NO", "REASON_CODE", "SOURCE_FILE_NAME"]])
+
+print("\nTotal rows:", len(raw))
