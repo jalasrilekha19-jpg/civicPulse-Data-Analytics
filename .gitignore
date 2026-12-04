@@ -1,0 +1,15 @@
+# Exclude all customer datasets
+*.csv
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Accidental files
+notepad
+python
