@@ -1,0 +1,32 @@
+CIVICPULSE - FEEDER EVENT ANALYSIS
+Client: Vidarbha Urja Vitaran Limited
+
+1. Total loaded records: 36,280
+2. Records with feeder information: 11,509
+3. Records with missing feeder information: 24,771
+4. Feeder-date candidate groups: 7,484
+5. Groups with 10 or more dockets: 37
+6. Groups with 50 or more dockets: 22
+
+TOP CANDIDATE:
+Feeder: F-UMR-09
+Date: 30-Aug-2026
+Dockets: 205
+First docket: 11:34
+Last docket: 13:51
+Time span: 137 minutes
+
+AVERAGE TIME SPAN:
+176.65 minutes
+
+IMPORTANT LIMITATIONS:
+- Candidate groups are not confirmed feeder faults.
+- Multiple dockets may relate to one feeder event.
+- Docket logging time is not actual restoration time.
+- Missing feeder values were not guessed or changed.
+- Client confirmation is required for event-identification rules.
+- Urban and rural restoration standards must be applied separately.
+- Planned shutdown dockets must be excluded.
+
+STATUS:
+Preliminary feeder-date analysis completed.
